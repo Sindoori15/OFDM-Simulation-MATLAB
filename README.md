@@ -1,4 +1,4 @@
-# OFDM System Simulation using MATLAB
+# OFDM Simulation using MATLAB
 
 ## Overview
 This project simulates an OFDM communication system using 16-QAM modulation over an AWGN channel.
